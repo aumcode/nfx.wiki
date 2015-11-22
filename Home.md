@@ -26,3 +26,5 @@ Welcome to the NFX wiki!
 [Thrift vs Glue Benchmark](http://blog.aumcode.com/2015/03/apache-thrift-vs-nfxglue-benchmark.html)
 
 [App Remote Terminals](http://blog.aumcode.com/2013/11/aum-cluster-application-remote-terminals.html)
+
+[Erlang/Mnesia CRUD](https://youtu.be/o9utCAMLydA)
