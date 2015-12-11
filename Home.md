@@ -2,6 +2,8 @@ Welcome to the NFX wiki!
 
 [Overview Wiki](https://github.com/aumcode/nfx/wiki/NFX-Unistack-Overview)
 
+##Demo/Use-cases
+https://github.com/aumcode/nfx-demos
 
 ##Tech Overview
 [What is UNISTACK?](http://blog.aumcode.com/2013/08/what-is-nfx-what-is-unistack.html)
