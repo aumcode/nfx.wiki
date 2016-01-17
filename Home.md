@@ -1,6 +1,7 @@
 Welcome to the NFX wiki!
 
 [Overview Wiki](https://github.com/aumcode/nfx/wiki/NFX-Unistack-Overview)
+[NFX Guides](https://github.com/aumcode/nfx/blob/master/Guides/README.md)
 
 ##Demo/Use-Cases
 https://github.com/aumcode/nfx-demos
