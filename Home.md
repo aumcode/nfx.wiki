@@ -2,7 +2,12 @@ Welcome to the NFX wiki!
 
 [Overview Wiki](https://github.com/aumcode/nfx/wiki/NFX-Unistack-Overview)
 
+## Guides
+
 2016/01 NEW! Check out [NFX Guides](https://github.com/aumcode/nfx/blob/master/Guides/README.md)
+
+Crash Course 1  https://youtu.be/Nr4fjf_L2gQ
+
 
 ##Demo/Use-Cases
 https://github.com/aumcode/nfx-demos
